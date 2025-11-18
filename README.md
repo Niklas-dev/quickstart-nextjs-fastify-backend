@@ -71,6 +71,7 @@ npm run dev
 ```
 
 Your application will be available at:
+
 - Frontend: http://localhost:3000
 - Backend API: http://localhost:3001
 - Health Check: http://localhost:3001/health
@@ -264,12 +265,14 @@ npm run lint             # Run ESLint
 ### Backend Deployment
 
 Deploy to platforms like:
+
 - **Railway**: Auto-deploy from Git
 - **Fly.io**: Dockerfile included
 - **Render**: Node.js service
 - **DigitalOcean App Platform**
 
 Environment variables needed:
+
 - `DATABASE_URL`
 - `BETTER_AUTH_SECRET`
 - `BETTER_AUTH_URL`
@@ -279,11 +282,13 @@ Environment variables needed:
 ### Frontend Deployment
 
 Deploy to:
+
 - **Vercel**: One-click deploy for Next.js
 - **Netlify**: Static site hosting
 - **Cloudflare Pages**
 
 Environment variables needed:
+
 - `NEXT_PUBLIC_API_URL`
 - `BETTER_AUTH_URL`
 
@@ -353,6 +358,7 @@ MIT License - Use freely in your projects!
 ## 🎯 What's Included
 
 The generated project includes working examples of:
+
 - User authentication (sign up, sign in, sign out)
 - Protected API endpoints
 - Database queries with Drizzle
